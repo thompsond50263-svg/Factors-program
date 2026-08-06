@@ -1,6 +1,6 @@
 # functions go here
 def statement_generator(statement, decoration):
-    print(f"\n{decoration * 5} {statement} {decoration}")
+    print(f"\n{decoration * 5} {statement} {decoration * 5}")
 
 
 # Displays instructions
@@ -23,5 +23,6 @@ want_instructions = input("Press enter to read the instructions "
 
 if want_instructions == "":
     instructions()
+else: ""
 
 print("program continues")
